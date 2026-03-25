@@ -13,7 +13,7 @@ with open('chunks.pkl','rb') as f:
 chunks_strings = data['chunks']
 chunk_embeddings = data['embeddings']
 
-threshhold=0.4
+threshhold=0.55
 vec1=np.array(input_embedding).reshape(1,-1)
 for i in range(len(chunk_embeddings)):
     vec2 = np.array(chunk_embeddings[i]).reshape(1,-1)
